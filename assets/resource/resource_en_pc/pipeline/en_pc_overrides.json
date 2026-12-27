@@ -336,5 +336,89 @@
             "^One-.*Bless",
             "^Quick Bless"
         ]
+    },
+    "确认开启奇忆甄选箱子": {
+        "expected": [
+            "^Open$"
+        ]
+    },
+    "confirmFlowerBox": {
+        "expected": [
+            "^Open$"
+        ]
+    },
+    "确认是顶级生长数据随机箱-候选1": {
+        "doc": "EN name wraps, so only its first line is matched.",
+        "expected": [
+            "^Top Growth Data"
+        ]
+    },
+    "确认是顶级生长数据随机箱-候选2": {
+        "doc": "EN name wraps, so only its first line is matched.",
+        "expected": [
+            "^Top Growth Data"
+        ]
+    },
+    "确认是顶级生长数据随机箱-候选3": {
+        "doc": "EN name wraps, so only its first line is matched.",
+        "expected": [
+            "^Top Growth Data"
+        ]
+    },
+    "确认是顶级生长数据随机箱-候选4": {
+        "doc": "EN name wraps, so only its first line is matched.",
+        "expected": [
+            "^Top Growth Data"
+        ]
+    },
+    "doubleCheckFlowerBox": {
+        "doc": "EN name wraps, so only its first line is matched.",
+        "expected": [
+            "^Top Growth Data"
+        ]
+    },
+    "进入常规峰值": {
+        "doc": "Let the tab switch finish, it closes the Periodic Returns window if that opens too early.",
+        "post_wait_freezes": 1000,
+        "post_delay": 1000
+    },
+    "peakValueAssessmentPageEnteredForFirstTime": {
+        "doc": "Reopen the window if the tab switch closed it.",
+        "next": [
+            "claimRewards",
+            "closePeriodicReturnsPage",
+            "[JumpBack]点击空白处关闭-通用",
+            "主动打开周期报酬-峰值推定"
+        ]
+    },
+    "开始作战-极限峰值": {
+        "expected": [
+            "^Start Battle",
+            "^Start Combat"
+        ]
+    },
+    "进入子群1-极限峰值": {
+        "doc": "The red line under the title hides the number from OCR, so each stage is told apart by its column.",
+        "expected": [
+            "^Frenzied",
+            "Horde"
+        ],
+        "roi": [80, 235, 370, 60]
+    },
+    "进入子群2-极限峰值": {
+        "doc": "See stage 1.",
+        "expected": [
+            "^Frenzied",
+            "Horde"
+        ],
+        "roi": [460, 235, 370, 60]
+    },
+    "进入子群3-极限峰值": {
+        "doc": "See stage 1.",
+        "expected": [
+            "^Frenzied",
+            "Horde"
+        ],
+        "roi": [845, 235, 370, 60]
     }
 }
