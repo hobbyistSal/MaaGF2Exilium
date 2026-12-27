@@ -1,0 +1,38 @@
+{
+    "点击模拟习练标签页": {
+        "doc": "EN client: event list tab (verified 2026-12-27 on the Global client).",
+        "expected": [
+            "^Simulation Exercise$"
+        ]
+    },
+    "确认选中模拟习练标签页": {
+        "doc": "EN client: event title (verified 2026-12-27 on the Global client).",
+        "expected": [
+            "^Simulation Exercise$"
+        ]
+    },
+    "模拟习练页面": {
+        "doc": "EN client: the title is also on the event list, so the Stage Rewards button marks the stage page (verified 2026-12-27 on the Global client).",
+        "expected": [
+            "^Stage Rewards$"
+        ]
+    },
+    "开始模拟习练战斗": {
+        "doc": "EN client: Challenge button (verified 2026-12-27 on the Global client).",
+        "expected": [
+            "^Challenge$"
+        ]
+    },
+    "领取关卡奖励-模拟习练": {
+        "doc": "EN client: Stage Rewards button (verified 2026-12-27 on the Global client).",
+        "expected": [
+            "^Stage Rewards$"
+        ]
+    },
+    "已进入关卡奖励-模拟习练": {
+        "doc": "EN client: reward list text (verified 2026-12-27 on the Global client).",
+        "expected": [
+            "^Clear Simulation Exercise"
+        ]
+    }
+}

@@ -420,5 +420,23 @@
             "Horde"
         ],
         "roi": [845, 235, 370, 60]
+    },
+    "进入模拟习练页面": {
+        "doc": "Retry, the PC client sometimes drops a click.",
+        "next": [
+            "模拟习练页面",
+            "进入模拟习练页面"
+        ]
+    },
+    "领取关卡奖励-模拟习练": {
+        "doc": "Retry, the PC client sometimes drops a click.",
+        "next": [
+            "已进入关卡奖励-模拟习练",
+            "领取关卡奖励-模拟习练"
+        ]
+    },
+    "领取奖励-限时中型活动": {
+        "doc": "Only the chest row, the character art looks like a red dot.",
+        "roi": [140, 585, 730, 90]
     }
 }

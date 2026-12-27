@@ -1,0 +1,12 @@
+{
+    "点击限时中型活动标签页": {
+        "doc": "EN client: outfit mission event, renamed each time. Now 'Shining Manager For A Day!' (verified 2026-12-27 on the Global client).",
+        "expected": [
+            "^Shining.*Manager"
+        ]
+    },
+    "领取奖励-限时中型活动": {
+        "doc": "This step repeats itself; the cap stops a false red dot from looping forever.",
+        "max_hit": 6
+    }
+}
