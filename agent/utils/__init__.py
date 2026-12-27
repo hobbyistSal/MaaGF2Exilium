@@ -4,6 +4,7 @@
 - `fuzzy_ocr`        单行模糊 OCR 识别
 - `scroll_end`       滚动到底判定与滚动状态重置
 - `clear_hit_count`  清空节点命中计数
+- `walk_guard`       PC 端走路时暂时接管鼠标键盘
 
 模块在这里只是收拢位置，注册仍靠 `main.py` 显式 import。
 """

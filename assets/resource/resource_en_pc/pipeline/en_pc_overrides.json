@@ -79,12 +79,12 @@
         "roi": [640, 540, 640, 180]
     },
     "CrewDeck-DeliciousCuisine-SkipAnimation": {
-        "doc": "resource_en's Skip image is emulator-sized; read the text and click it.",
+        "doc": "resource_en Skip image is emulator-sized; read the text. The roi leaves out the Auto button beside it, which OCR would merge into one line.",
         "recognition": "OCR",
         "expected": [
-            "^Skip"
+            "Skip"
         ],
-        "roi": [1000, 0, 280, 75],
+        "roi": [1165, 8, 110, 48],
         "target": true
     },
     "inShop": {
@@ -119,5 +119,74 @@
         ],
         "roi": [0, 0, 0, 0],
         "target": true
+    },
+    "claimPlatoonDailySupply": {
+        "doc": "Retry: a single press can miss, and the step then ended without claiming. Leaves the page after 3 tries.",
+        "post_delay": 1500,
+        "max_hit": 3,
+        "next": [
+            "closeDailySupplyResultPage",
+            "claimPlatoonDailySupply",
+            "exitPlatoonDailyPage"
+        ]
+    },
+    "CrewDeck-DeliciousCuisine-Start": {
+        "doc": "PC: hold the mouse before walking, moving it turns the camera and the walk goes off course.",
+        "next": [
+            "[JumpBack]CrewDeck-DeliciousCuisine-GoToLounge",
+            "CrewDeck-DeliciousCuisine-FoodEffectActive",
+            "PcWalk-HoldForCooking"
+        ]
+    },
+    "PcWalk-HoldForCooking": {
+        "doc": "Centres the game and holds mouse and keyboard, 30 s at most.",
+        "action": "Custom",
+        "custom_action": "walk_guard_hold",
+        "custom_action_param": {
+            "timeout": 30
+        },
+        "next": [
+            "CrewDeck-DeliciousCuisine-WalkToArea"
+        ]
+    },
+    "CrewDeck-DeliciousCuisine-StandardDishSelected": {
+        "doc": "Walking is done, give the mouse back.",
+        "action": "Custom",
+        "custom_action": "walk_guard_release"
+    },
+    "CrewDeck-TeaTime-Unlocked": {
+        "doc": "Hold the mouse for the walk to the bar, 100 s at most.",
+        "action": "Custom",
+        "custom_action": "walk_guard_hold",
+        "custom_action_param": {
+            "timeout": 100
+        }
+    },
+    "CrewDeck-TeaTime-ConfirmEnter": {
+        "doc": "The section titles wrap onto two lines on PC (Classic / Drink). Walking is done here, so give the mouse back.",
+        "expected": [
+            "^Classic",
+            "^Today"
+        ],
+        "roi": [20, 55, 220, 460],
+        "action": "Custom",
+        "custom_action": "walk_guard_release"
+    },
+    "CrewDeck-ReturnToDeck": {
+        "doc": "Also reached when a walk gives up: make sure the mouse is given back.",
+        "action": "Custom",
+        "custom_action": "walk_guard_release"
+    },
+    "CrewDeck-TeaTime-SkipAnimation": {
+        "doc": "Leaves out the Auto button beside Skip, OCR can merge both into one line and the click lands between them.",
+        "roi": [1165, 8, 110, 48]
+    },
+    "CrewDeck-RecreationPoint-SelectEventsTab": {
+        "doc": "EN tab name is Recreation Events, wrapped onto two lines.",
+        "expected": [
+            "^Recreation",
+            "^Events$"
+        ],
+        "roi": [185, 105, 115, 50]
     }
 }

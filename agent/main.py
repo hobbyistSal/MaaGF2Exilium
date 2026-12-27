@@ -8,7 +8,7 @@ import auto_deploy
 import community_daily_action
 import shop_exchange
 import timeLimitedEvents.auto
-from utils import clear_hit_count, fuzzy_ocr, ocr_queue, scroll_end
+from utils import clear_hit_count, fuzzy_ocr, ocr_queue, scroll_end, walk_guard
 import timeLimitedEvents.entry
 import timeLimitedEvents.push
 
