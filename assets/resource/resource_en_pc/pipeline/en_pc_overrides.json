@@ -188,5 +188,153 @@
             "^Events$"
         ],
         "roi": [185, 105, 115, 50]
+    },
+    "开始循环助手任务": {
+        "doc": "Go home first when the task starts on another screen; the A hotkey only works there.",
+        "next": [
+            "进入循环助手页面",
+            "[JumpBack]returnToHomePage"
+        ]
+    },
+    "进入循环助手页面": {
+        "doc": "Press A only on the home screen (resource_pc presses it anywhere).",
+        "recognition": "OCR",
+        "expected": [
+            "Campaign"
+        ],
+        "roi": [880, 40, 400, 120]
+    },
+    "开启远航巡录": {
+        "expected": "Begin Voyage Logs"
+    },
+    "切换到动态标签页": {
+        "expected": [
+            "^Status$"
+        ]
+    },
+    "确认进入动态祝福页": {
+        "expected": "Number of"
+    },
+    "领取周期奖励-实兵演习": {
+        "expected": "^Rewards$"
+    },
+    "领取段位奖励-实兵演习": {
+        "expected": "Claim All"
+    },
+    "领取参与奖励-实兵演习": {
+        "expected": "Claim All"
+    },
+    "发现新周期-极限峰值（峰值推定界面）": {
+        "expected": [
+            "New Season Begins",
+            "New Season"
+        ]
+    },
+    "发现新周期-极限峰值": {
+        "expected": "New Season Begins"
+    },
+    "领取周期报酬-极限峰值": {
+        "expected": "Claim All"
+    },
+    "一键领取-通用": {
+        "expected": [
+            "Claim All"
+        ]
+    },
+    "TimeLimitedEvents-Shop-CloseResult": {
+        "expected": [
+            "anywhere to exit",
+            "anywhere to continue",
+            "anywhere on the screen to continue"
+        ]
+    },
+    "TimeLimitedEvents-StageProgress-MaterialBackToLoop": {
+        "expected": [
+            "^Supply"
+        ],
+        "roi": [500, 20, 300, 70]
+    },
+    "TimeLimitedEvents-Sweep-OnMap": {
+        "expected": [
+            "^Supply"
+        ]
+    },
+    "领取今日任务-闪耀星愿": {
+        "expected": [
+            "Claim All"
+        ]
+    },
+    "ShiningStarWish-Sweep-Confirm": {
+        "expected": [
+            "^Confirm$"
+        ]
+    },
+    "StartGame_loadingSource": {
+        "expected": [
+            "Loading ?Res"
+        ]
+    },
+    "TimeLimitedEvents-StageProgress-StoryBackToLoop": {
+        "expected": [
+            "^Story$",
+            "^Story Mode"
+        ],
+        "roi": [500, 20, 300, 70]
+    },
+    "进入模拟作战页面-模拟作战通用": {
+        "doc": "Only the last tab: OCR joins it with Supply Missions into one line.",
+        "roi": [1062, 14, 200, 44]
+    },
+    "clickEnterPeakValueAssessmentPage": {
+        "doc": "Title wraps onto two lines on PC.",
+        "expected": [
+            "^Peak Value"
+        ]
+    },
+    "进入峰值推定-极限峰值": {
+        "doc": "Title wraps onto two lines on PC.",
+        "expected": [
+            "^Peak Value"
+        ]
+    },
+    "已进入模拟作战页面-模拟作战通用": {
+        "expected": [
+            "Combat Exercise",
+            "^Peak Value"
+        ]
+    },
+    "TimeLimitedEvents-Chapter-MapOpen": {
+        "any_of": [
+            {
+                "recognition": "OCR",
+                "expected": [
+                    "^Story$"
+                ],
+                "roi": [500, 15, 300, 90]
+            },
+            {
+                "recognition": "OCR",
+                "expected": [
+                    "^Supply"
+                ],
+                "roi": [500, 15, 300, 90]
+            }
+        ]
+    },
+    "WishlistPurchase-QuantityIsZero": {
+        "doc": "PC shows the total further right.",
+        "roi": [880, 650, 110, 44],
+        "only_rec": false
+    },
+    "WishlistPurchase-CannotExchange": {
+        "roi": [880, 650, 110, 44]
+    },
+    "点击一键祝福": {
+        "doc": "EN label is a guess; the button is hidden once all blessings are used.",
+        "expected": [
+            "^Bless All",
+            "^One-.*Bless",
+            "^Quick Bless"
+        ]
     }
 }
