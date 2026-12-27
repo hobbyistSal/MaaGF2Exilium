@@ -28,5 +28,96 @@
     "boundaryAdvanceDelegateRewardFull": {
         "doc": "The EN sentence is longer than the CN one and does not fit the PC roi; scan the whole frame like resource_en.",
         "roi": [0, 0, 1280, 720]
+    },
+    "enterCommissionToClaimTask": {
+        "roi": [870, 645, 110, 55]
+    },
+    "DispatchCenter-enterCommissionPage": {
+        "roi": [870, 645, 110, 55]
+    },
+    "PlatoonTasks": {
+        "roi": [945, 645, 110, 55]
+    },
+    "clickPlatoonButton": {
+        "roi": [945, 645, 110, 55]
+    },
+    "waitingForClaimPageLoading": {
+        "doc": "The number in 'Daily Objectives 10/13' sits further right than in the CN title.",
+        "roi": [455, 86, 60, 28]
+    },
+    "clickEmailsButton": {
+        "doc": "PC opens mail with the M key, so it only has to be on the home screen. The envelope icon is missing when the home background shows no doll.",
+        "recognition": "OCR",
+        "expected": "Campaign",
+        "roi": [880, 40, 400, 120]
+    },
+    "findPass": {
+        "doc": "EN home screen: 'Voyage' in the bottom bar.",
+        "recognition": "Or",
+        "any_of": [
+            {
+                "recognition": "OCR",
+                "expected": "^Voyage",
+                "roi": [665, 645, 90, 55]
+            }
+        ]
+    },
+    "进入活动页面-活动通用": {
+        "doc": "resource_en's icon crop is emulator-sized. On PC the labels are far enough apart to read 'Event' alone.",
+        "recognition": "OCR",
+        "expected": [
+            "^Events?$"
+        ],
+        "roi": [820, 650, 66, 50]
+    },
+    "点击作战开始按钮-通用战斗": {
+        "doc": "resource_en's button image is emulator-sized; read the text.",
+        "recognition": "OCR",
+        "expected": [
+            "Combat Start"
+        ],
+        "roi": [640, 540, 640, 180]
+    },
+    "CrewDeck-DeliciousCuisine-SkipAnimation": {
+        "doc": "resource_en's Skip image is emulator-sized; read the text and click it.",
+        "recognition": "OCR",
+        "expected": [
+            "^Skip"
+        ],
+        "roi": [1000, 0, 280, 75],
+        "target": true
+    },
+    "inShop": {
+        "roi": [0, 60, 320, 520]
+    },
+    "enterQualitySelection": {
+        "roi": [0, 60, 320, 520]
+    },
+    "DispatchCenter-inDispatchCenter": {
+        "roi": [450, 580, 830, 140]
+    },
+    "DispatchCenter-enterDispatchIncomePage": {
+        "roi": [450, 580, 830, 140]
+    },
+    "DispatchCenter-inDispatchIncome": {
+        "roi": [0, 60, 320, 260]
+    },
+    "DispatchCenter-enterIntelligenceStoragePage": {
+        "roi": [0, 60, 320, 260]
+    },
+    "DispatchCenter-enterResourceProductionPage": {
+        "roi": [0, 60, 320, 260]
+    },
+    "循环进行中": {
+        "roi": [300, 560, 680, 160]
+    },
+    "CrewDeck-DeliciousCuisine-SelectStandardDish": {
+        "doc": "The PC tab icon image works in any language; drop the emulator roi and click point from resource_en.",
+        "recognition": "TemplateMatch",
+        "template": [
+            "CrewDeck/DeliciousCuisine-StandardDishes.png"
+        ],
+        "roi": [0, 0, 0, 0],
+        "target": true
     }
 }
