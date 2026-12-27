@@ -1,0 +1,32 @@
+{
+    // Loaded last by "英语资源(PC端)": base -> resource_en -> resource_pc -> this file.
+    // Only holds nodes where the EN text and the PC layout have to be set together.
+    "claimRewards": {
+        "doc": "resource_pc sets Chinese button text here; restore the EN text and keep the PC roi (popup's right column).",
+        "expected": [
+            "Claim All",
+            "^Claim$"
+        ]
+    },
+    "AutoSweepBattleSupplyOperationPrepareIsAccessories": {
+        "doc": "resource_pc redefines the whole any_of with Chinese text; same rois, EN text.",
+        "recognition": "Or",
+        "any_of": [
+            {
+                "recognition": "OCR",
+                "expected": [
+                    "^Next"
+                ],
+                "roi": [652, 542, 250, 66]
+            },
+            {
+                "recognition": "TemplateMatch",
+                "template": "补给作战/定向精研_下一步.png"
+            }
+        ]
+    },
+    "boundaryAdvanceDelegateRewardFull": {
+        "doc": "The EN sentence is longer than the CN one and does not fit the PC roi; scan the whole frame like resource_en.",
+        "roi": [0, 0, 1280, 720]
+    }
+}

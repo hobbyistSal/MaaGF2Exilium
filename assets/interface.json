@@ -76,6 +76,21 @@
         "options/timeLimitedEvents",
         "resource/resource_pc"
       ]
+    },
+    {
+      "name": "英语资源(PC端)",
+      "controller": [
+        "桌面端-前台",
+        "桌面端-后台"
+      ],
+      "label": "$英语资源(PC端)",
+      "path": [
+        "resource/base",
+        "options/timeLimitedEvents",
+        "resource/resource_en",
+        "resource/resource_pc",
+        "resource/resource_en_pc"
+      ]
     }
   ],
   "name": "少女前线2：追放自动化助手",

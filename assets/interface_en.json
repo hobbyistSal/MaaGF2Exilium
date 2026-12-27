@@ -8,6 +8,7 @@
   "中文资源(模拟器)": "Chinese Resource (Emulator)",
   "英语资源(模拟器)": "English Resource (Emulator)",
   "中文资源(PC端)": "Chinese Resource (PC)",
+  "英语资源(PC端)": "English Resource (PC)",
   "社区每日操作": "CN-Daily Web Tasks",
   "启动少女前线2": "Launch GFL2: Exilium",
   "启动少女前线2说明": "1.Select the correct controller and resource in Connection Settings. Emulator and PC resources must be selected manually.\n\n2.Before using the PC client, set the game to 1280x720 resolution and launch the script as administrator (right-click MaaGF2Exilium.exe → Properties → Compatibility → check \"Run this program as an administrator\"). The controller and resource must also be set to the PC options.\n\n3.Server selection is available under Settings → Task Settings → Global Settings. Server selection only works on the emulator; for PC, use the pre-execution script or launch the game manually.",
