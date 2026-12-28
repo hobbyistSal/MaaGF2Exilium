@@ -2,10 +2,11 @@
     // Loaded last by "英语资源(PC端)": base -> resource_en -> resource_pc -> this file.
     // Only holds nodes where the EN text and the PC layout have to be set together.
     "claimRewards": {
-        "doc": "resource_pc sets Chinese button text here; restore the EN text and keep the PC roi (popup's right column).",
-        "expected": [
-            "Claim All",
-            "^Claim$"
+        "doc": "A second click can close the result page before it is seen, so also leave from the list itself.",
+        "next": [
+            "closeResultPage",
+            "claimRewards",
+            "PcPeak-RewardsClaimed"
         ]
     },
     "AutoSweepBattleSupplyOperationPrepareIsAccessories": {
@@ -438,5 +439,79 @@
     "领取奖励-限时中型活动": {
         "doc": "Only the chest row, the character art looks like a red dot.",
         "roi": [140, 585, 730, 90]
+    },
+    "claimAllEmails": {
+        "doc": "The 'No items to collect' message is short and can be missed, so leave after a few tries.",
+        "max_hit": 4,
+        "next": [
+            "noUnclaimedItems",
+            "closeClaimAllEmailsPopup",
+            "claimAllEmails",
+            "PcMail-NothingLeft"
+        ]
+    },
+    "PcMail-NothingLeft": {
+        "doc": "Still on the mail page after the last Claim All.",
+        "recognition": "OCR",
+        "expected": [
+            "^Delete Read"
+        ],
+        "roi": [20, 650, 190, 60],
+        "next": [
+            "findSurveyEmail",
+            "exitEmails"
+        ]
+    },
+    "点击空白处关闭-通用": {
+        "doc": "Also closes the New Season screen (Click anywhere to continue).",
+        "expected": [
+            "anywhere to exit",
+            "anywhere to continue",
+            "anywhere on the screen to continue"
+        ]
+    },
+    "boundaryAdvanceDelegateOneClickClaim": {
+        "doc": "The result page can be closed before it is seen, so leave after the last try.",
+        "next": [
+            "boundaryAdvanceDelegateRewardClaimResultPage",
+            "boundaryAdvanceDelegateOneClickClaim",
+            "PcBoundary-ClaimDone"
+        ]
+    },
+    "PcBoundary-ClaimDone": {
+        "doc": "Back on the Crystal Collection page after claiming.",
+        "recognition": "OCR",
+        "expected": [
+            "^Crystal Collection$"
+        ],
+        "roi": [480, 35, 320, 45],
+        "next": [
+            "exitBoundaryAdvance"
+        ]
+    },
+    "PcPeak-RewardsClaimed": {
+        "doc": "Periodic Returns is open with nothing left to claim.",
+        "recognition": "OCR",
+        "expected": [
+            "Periodic Returns"
+        ],
+        "roi": [540, 116, 200, 60],
+        "post_wait_freezes": 500,
+        "next": [
+            "closeResultPage",
+            "closePeriodicReturnsPage"
+        ]
+    },
+    "claimJourneyMileStoneReward": {
+        "doc": "A second click can close the result page before it is seen, so also leave from the tab itself.",
+        "post_delay": 1500,
+        "next": [
+            "claimJourneyMileStoneReward",
+            "closeClaimJourneyMileStoneRewardResultPage",
+            "returnToHomePage"
+        ]
+    },
+    "DispatchCenter-dispatchProgressing": {
+        "roi": [1090, 560, 170, 50]
     }
 }
